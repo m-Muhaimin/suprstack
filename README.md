@@ -1,6 +1,6 @@
-# Realtime chat example using Supabase
+# SuprStack - Realtime chat example using Supabase
 
-This is a full-stack Slack clone example using:
+This is a full-stack Slack clone example with SuprStack branding using:
 
 - Frontend:
   - [Next.js](https://github.com/vercel/next.js) - a React framework for production.

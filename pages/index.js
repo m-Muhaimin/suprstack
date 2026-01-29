@@ -27,6 +27,10 @@ const Home = () => {
     <div className="w-full h-full flex justify-center items-center p-4 bg-gray-300">
       <div className="w-full sm:w-1/2 xl:w-1/3">
         <div className="border-teal p-8 border-t-12 bg-white mb-6 rounded-lg shadow-lg bg-white">
+          <div className="mb-6 text-center">
+            <h1 className="text-3xl font-bold text-indigo-700">SuprStack</h1>
+            <p className="text-gray-600 text-sm mt-1">Real-time team collaboration</p>
+          </div>
           <div className="mb-4">
             <label className="font-bold text-grey-darker block mb-2">Email</label>
             <input

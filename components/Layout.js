@@ -33,6 +33,9 @@ export default function Layout(props) {
         style={{ maxWidth: '20%', minWidth: 150, maxHeight: '100vh' }}
       >
         <div className="p-2 ">
+          <div className="p-4 border-b border-gray-700">
+            <h1 className="text-2xl font-bold text-white">SuprStack</h1>
+          </div>
           <div className="p-2">
             <button
               className="bg-blue-900 hover:bg-blue-800 text-white py-2 px-4 rounded w-full transition duration-150"
